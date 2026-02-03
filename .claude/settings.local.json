@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:x.com)",
+      "Bash(xargs:*)",
+      "Bash(export PATH=\"/usr/bin:/bin:$PWD/tools/ffmpeg-master-latest-win64-gpl/bin:/c/Program Files/nodejs:$PATH\")",
+      "Bash(ffmpeg:*)",
+      "Bash(curl:*)",
+      "Bash(bash \"../../../../.claude/skills/剪口播/scripts/volcengine_transcribe.sh\" \"https://h.uguu.se/ZGFiAZNX.mp3\")",
+      "Bash(node:*)",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
